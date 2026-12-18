@@ -1,8 +1,8 @@
 {
   "title": "卷烟品牌",
-  "subtitle": "Cigarette Brands",
-  "archive": "Archive",
-  "searchPlaceholder": "Search brands…",
+  "subtitle": "中国香烟品牌档案",
+  "archive": "档案",
+  "searchPlaceholder": "搜索品牌…",
   "sectionLabel": "品牌索引",
   "regions": {
     "mainland": "大陆",

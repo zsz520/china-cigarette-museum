@@ -1,7 +1,7 @@
 {
   "title": "中国卷烟博物馆",
   "subtitle": "Chinese Cigarette Museum",
-  "stats": "{{brands}} brands · {{products}} products",
+  "stats": "{{brands}} 个品牌 · {{products}} 款产品",
   "browseCollection": "浏览收藏",
   "howItWorks": "使用指南",
   "whyThisExists": "项目介绍",

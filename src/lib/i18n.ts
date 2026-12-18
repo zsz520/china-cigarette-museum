@@ -15,6 +15,9 @@ import zhCNManufacturers from "../locales/zh-CN/manufacturers.json";
 import zhCNDetails from "../locales/zh-CN/details.json";
 import zhCNSocial from "../locales/zh-CN/social.json";
 import zhCNAccount from "../locales/zh-CN/account.json";
+import zhCNRecommend from "../locales/zh-CN/recommend.json";
+import zhCNPreservation from "../locales/zh-CN/preservation.json";
+import zhAuthenticity from "../locales/zh/authenticity.json";
 
 import enUSCommon from "../locales/en-US/common.json";
 import enUSDashboard from "../locales/en-US/dashboard.json";
@@ -28,6 +31,9 @@ import enUSManufacturers from "../locales/en-US/manufacturers.json";
 import enUSDetails from "../locales/en-US/details.json";
 import enUSSocial from "../locales/en-US/social.json";
 import enUSAccount from "../locales/en-US/account.json";
+import enUSRecommend from "../locales/en-US/recommend.json";
+import enUSPreservation from "../locales/en-US/preservation.json";
+import enAuthenticity from "../locales/en/authenticity.json";
 
 const resources = {
   "zh-CN": {
@@ -43,6 +49,9 @@ const resources = {
     details: zhCNDetails,
     social: zhCNSocial,
     account: zhCNAccount,
+    recommend: zhCNRecommend,
+    preservation: zhCNPreservation,
+    authenticity: zhAuthenticity,
   },
   "en-US": {
     common: enUSCommon,
@@ -57,6 +66,9 @@ const resources = {
     details: enUSDetails,
     social: enUSSocial,
     account: enUSAccount,
+    recommend: enUSRecommend,
+    preservation: enUSPreservation,
+    authenticity: enAuthenticity,
   },
 };
 
@@ -80,6 +92,9 @@ i18n
       "details",
       "social",
       "account",
+      "recommend",
+      "preservation",
+      "authenticity",
     ],
     interpolation: {
       escapeValue: false,
