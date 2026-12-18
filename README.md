@@ -151,7 +151,7 @@ npx serve out
 | 移除 6 个动态 OG 图片路由（依赖 Edge Runtime） | 已删除 `opengraph-image.tsx`、`twitter-image.tsx` | Edge Runtime 无法静态导出，社交卡片改用静态图标 |
 | 返回首页/跳转路径带上 `basePath` | `src/app/sku/[id]/SkuDetailClient.tsx`、`src/app/layout.tsx` | 避免部署在子路径下时跳到域名根目录 |
 | 新增爬虫与每周同步工作流 | `crawler/crawl.py`、`crawler/requirements.txt`、`crawler/brand_pinyin.json`、`.github/workflows/deploy-pages.yml` | 每周自动从 ciggies.app 全量刷新数据，自动提交、构建、发布 |
-| 中文补全与默认中文 | `crawler/crawl.py`、`src/lib/i18n.ts` | 源站有中文优先取中文，缺失时按规格/公司生成中文说明；首次访问默认中文（localStorage → htmlTag → navigator） |
+| 中文补全与默认中文 | `crawler/crawl.py`、`src/lib/i18n.ts`、`src/locales/zh-CN/` | 源站有中文优先取中文，缺失时按规格/公司生成中文说明；首次访问默认中文（localStorage → htmlTag → navigator）；注册 recommend / preservation / authenticity 命名空间，补全首页统计、品牌页、厂商页残留英文文案 |
 | 统计数字自动推导 | `src/data/home-catalog.ts`、`src/data/brand-catalog.ts` | 品牌数/产品数不再写死，随每周数据自动更新 |
 | 更新动态路由单元测试 | `src/app/**/page.test.tsx` | 适配 `useParams()` 与客户端组件拆分 |
 | 清理 Vercel / Cloudflare / Bun 部署脚本与配置 | 已删除 | 只保留 GitHub Pages 一条部署链路 |
