@@ -1,0 +1,69 @@
+{
+  "appName": "中国烟草博物馆",
+  "appNameEn": "Chinese Cigarette Museum",
+  "loading": "加载中…",
+  "error": "错误",
+  "success": "成功",
+  "cancel": "取消",
+  "confirm": "确认",
+  "save": "保存",
+  "delete": "删除",
+  "edit": "编辑",
+  "back": "返回",
+  "submit": "提交",
+  "search": "搜索",
+  "noResults": "没有找到结果",
+  "optional": "可选",
+  "required": "必填",
+  "or": "或者",
+  "brands": "品牌",
+  "products": "产品",
+  "manufacturers": "厂商",
+  "collection": "收藏",
+  "community": "社区",
+  "chat": "聊天",
+  "my": "我的",
+  "theme": {
+    "light": "浅色",
+    "dark": "深色",
+    "system": "跟随系统"
+  },
+  "language": {
+    "zh": "中文",
+    "en": "English"
+  },
+  "switchLanguage": "切换语言",
+  "productBrowser": {
+    "searchPlaceholder": "搜索产品…",
+    "results": "结果",
+    "empty": "没有匹配的产品",
+    "region": {
+      "all": "全部",
+      "mainland": "大陆",
+      "hkmo": "港澳台",
+      "international": "进口"
+    },
+    "format": {
+      "all": "规格",
+      "regular": "常规",
+      "hard": "硬盒",
+      "soft": "软盒",
+      "middle": "中支",
+      "slim": "细支",
+      "short": "短支",
+      "capsule": "爆珠",
+      "cigar": "雪茄"
+    },
+    "sort": {
+      "newest": "最新",
+      "priceAsc": "价格从低到高",
+      "priceDesc": "价格从高到低",
+      "name": "名称"
+    }
+  },
+  "notFound": {
+    "title": "页面不存在",
+    "description": "抱歉，你访问的页面不存在或已被移动。",
+    "backHome": "返回首页"
+  }
+}

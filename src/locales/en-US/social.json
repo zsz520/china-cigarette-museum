@@ -1,0 +1,48 @@
+{
+  "feed": {
+    "eyebrow": "Archive",
+    "title": "Collection Feed",
+    "subtitle": "Recent updates across makers, brands, and products.",
+    "activityLabel": "Latest entries",
+    "streamLabel": "Mixed stream",
+    "summaryLabel": "Entries",
+    "all": "All",
+    "makers": "Makers",
+    "brands": "Brands",
+    "products": "Products",
+    "notSignedIn": "Not signed in",
+    "signIn": "Sign In",
+    "favorites": "Favorites",
+    "tried": "Tried",
+    "wishlist": "Wishlist",
+    "empty": "Sign in to track your collection",
+    "helper": "Your collection activity will appear here once you sign in."
+  },
+  "community": {
+    "eyebrow": "Collector Network",
+    "title": "Community",
+    "subtitle": "Collectors with a username, ranked by packs tried.",
+    "cta": "Sign up to appear on the leaderboard",
+    "sectionLabel": "Collector index",
+    "streamLabel": "Ranked directory",
+    "collectors": "Collectors",
+    "mostTried": "Most tried",
+    "mostFavorited": "Most favorited",
+    "brands": "Brands",
+    "tried": "Tried",
+    "favorited": "Fav"
+  },
+  "chat": {
+    "eyebrow": "Live Lounge",
+    "title": "Ciggie Chat",
+    "online": "{{count}} online",
+    "placeholder": "Sign in to chat...",
+    "subtitle": "Drop into the live room to swap finds, travel tips, and pack impressions.",
+    "sectionLabel": "Live messages",
+    "streamLabel": "Locked room"
+  },
+  "gallery": {
+    "desktopHint": "WASD pan · Q/E zoom · Click to open",
+    "mobileHint": "Drag · Pinch to zoom · Tap to open"
+  }
+}

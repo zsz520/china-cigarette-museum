@@ -1,0 +1,48 @@
+{
+  "feed": {
+    "eyebrow": "馆藏",
+    "title": "馆藏动态",
+    "subtitle": "查看厂商、品牌与产品的最近更新。",
+    "activityLabel": "最新条目",
+    "streamLabel": "混合动态",
+    "summaryLabel": "条目数",
+    "all": "全部",
+    "makers": "厂商",
+    "brands": "品牌",
+    "products": "产品",
+    "notSignedIn": "未登录",
+    "signIn": "登录",
+    "favorites": "收藏",
+    "tried": "尝试",
+    "wishlist": "想抽",
+    "empty": "登录后即可追踪你的收藏",
+    "helper": "登录后，你的收藏动态会显示在这里。"
+  },
+  "community": {
+    "eyebrow": "收藏者网络",
+    "title": "社区",
+    "subtitle": "按尝试过的烟包数量为已设置用户名的收藏者排序。",
+    "cta": "注册后登上排行榜",
+    "sectionLabel": "收藏者索引",
+    "streamLabel": "排行目录",
+    "collectors": "收藏者",
+    "mostTried": "尝试最多",
+    "mostFavorited": "收藏最多",
+    "brands": "品牌",
+    "tried": "尝试",
+    "favorited": "收藏"
+  },
+  "chat": {
+    "eyebrow": "实时聊天",
+    "title": "烟友聊天",
+    "online": "{{count}} 人在线",
+    "placeholder": "登录后即可聊天...",
+    "subtitle": "和大家分享新发现、旅行线索以及你最近抽到的烟。",
+    "sectionLabel": "实时消息",
+    "streamLabel": "受限房间"
+  },
+  "gallery": {
+    "desktopHint": "WASD 平移 · Q/E 缩放 · 点击查看",
+    "mobileHint": "拖拽 · 双指缩放 · 点击查看"
+  }
+}

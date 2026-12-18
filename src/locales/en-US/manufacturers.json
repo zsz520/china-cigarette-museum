@@ -1,0 +1,34 @@
+{
+  "badge": "Makers",
+  "title": "Maker Directory",
+  "subtitle": "Browse tobacco makers and the brands they produce across the collection.",
+  "searchPlaceholder": "Search makers or brands...",
+  "sectionLabel": "Maker index",
+  "filters": {
+    "region": "Region",
+    "allRegions": "All regions",
+    "mainland": "Mainland China",
+    "international": "International / Other",
+    "sort": "Sort",
+    "clear": "Clear filters"
+  },
+  "sort": {
+    "brands": "By brands",
+    "products": "By products",
+    "name": "By name"
+  },
+  "stats": {
+    "all": "{{total}} makers",
+    "filtered": "Showing {{filtered}} / {{total}} makers",
+    "filteredBadge": "Filtered"
+  },
+  "empty": {
+    "filteredTitle": "No matching makers found",
+    "filteredDescription": "Try adjusting your search or filters",
+    "defaultTitle": "No makers available",
+    "defaultDescription": "Please check back later"
+  },
+  "card": {
+    "brandsCount": "{{count}} brands"
+  }
+}

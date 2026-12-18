@@ -1,0 +1,13 @@
+{
+  "title": "卷烟品牌",
+  "subtitle": "Cigarette Brands",
+  "archive": "Archive",
+  "searchPlaceholder": "Search brands…",
+  "sectionLabel": "品牌索引",
+  "regions": {
+    "mainland": "大陆",
+    "hkmo": "港澳",
+    "international": "国际",
+    "historical": "历史"
+  }
+}

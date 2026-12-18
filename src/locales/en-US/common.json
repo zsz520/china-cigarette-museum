@@ -1,0 +1,69 @@
+{
+  "appName": "Chinese Cigarette Museum",
+  "appNameEn": "Chinese Cigarette Museum",
+  "loading": "Loading…",
+  "error": "Error",
+  "success": "Success",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "save": "Save",
+  "delete": "Delete",
+  "edit": "Edit",
+  "back": "Back",
+  "submit": "Submit",
+  "search": "Search",
+  "noResults": "No results found",
+  "optional": "Optional",
+  "required": "Required",
+  "or": "or",
+  "brands": "Brands",
+  "products": "Products",
+  "manufacturers": "Makers",
+  "collection": "Collection",
+  "community": "Community",
+  "chat": "Chat",
+  "my": "My",
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "language": {
+    "zh": "中文",
+    "en": "English"
+  },
+  "switchLanguage": "Switch language",
+  "productBrowser": {
+    "searchPlaceholder": "Search products...",
+    "results": "Results",
+    "empty": "No matching products",
+    "region": {
+      "all": "All",
+      "mainland": "Mainland",
+      "hkmo": "Hong Kong & Macau",
+      "international": "Imported"
+    },
+    "format": {
+      "all": "Format",
+      "regular": "Regular",
+      "hard": "Hard",
+      "soft": "Soft",
+      "middle": "Middle",
+      "slim": "Slim",
+      "short": "Short",
+      "capsule": "Capsule",
+      "cigar": "Cigar"
+    },
+    "sort": {
+      "newest": "Newest",
+      "priceAsc": "Price Low to High",
+      "priceDesc": "Price High to Low",
+      "name": "Name"
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "Sorry, the page you requested does not exist or has moved.",
+    "backHome": "Return home"
+  }
+}

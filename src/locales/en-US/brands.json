@@ -1,0 +1,13 @@
+{
+  "title": "Cigarette Brands",
+  "subtitle": "Cigarette Brands",
+  "archive": "Archive",
+  "searchPlaceholder": "Search brands…",
+  "sectionLabel": "Brand index",
+  "regions": {
+    "mainland": "Mainland",
+    "hkmo": "HK/MO",
+    "international": "International",
+    "historical": "Historical"
+  }
+}
