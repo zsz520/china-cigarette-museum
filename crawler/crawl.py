@@ -901,6 +901,20 @@ def crawl(mode="full", workers=6, limit=None, out_dir=None, data_dir=None):
     if failures:
         print(f"      ! 失败 {len(failures)} 个，样例: {failures[:5]}", flush=True)
 
+    # 内容完全一致的产品沿用旧 crawled_at，避免每周仅因时间戳产生无意义提交
+    unchanged = 0
+    for sid, new_item in product_results.items():
+        old = existing_products.get(sid)
+        if not old:
+            continue
+        old_cmp = {k: v for k, v in old.items() if k != "crawled_at"}
+        new_cmp = {k: v for k, v in new_item.items() if k != "crawled_at"}
+        if old_cmp == new_cmp:
+            new_item["crawled_at"] = old.get("crawled_at", new_item.get("crawled_at"))
+            unchanged += 1
+    if unchanged:
+        print(f"      内容未变化、沿用旧 crawled_at 的产品: {unchanged}", flush=True)
+
     # 合并数据
     products = {}
     if mode == "incremental":
