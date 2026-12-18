@@ -1,25 +1,74 @@
-name: Deploy to GitHub Pages
+name: Update Data & Deploy to GitHub Pages
 
 on:
   push:
     branches: [main]
+  schedule:
+    # 每周一 02:17 UTC（北京时间 10:17）自动从 ciggies.app 同步数据并重新部署
+    - cron: "17 2 * * 1"
   workflow_dispatch:
+    inputs:
+      crawl:
+        description: "是否同时抓取最新数据（全量刷新）"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
+  crawl:
+    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl == true)
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: crawler/requirements.txt
+
+      - name: Install crawler dependencies
+        run: pip install -r crawler/requirements.txt
+
+      - name: Crawl ciggies.app
+        run: python crawler/crawl.py --mode full --workers 8
+
+      - name: Commit data changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data crawler/brand_pinyin.json
+          if git diff --cached --quiet; then
+            echo "数据无变化，跳过提交"
+          else
+            git commit -m "chore(data): 每周同步 ciggies.app ($(date -u +%Y-%m-%d))"
+            git push origin main
+          fi
+
   build:
+    needs: [crawl]
+    if: always() && (needs.crawl.result == 'success' || needs.crawl.result == 'skipped')
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          # 定时抓取任务会先提交新数据，这里拉取 main 最新提交
+          ref: main
 
       - name: Setup Node.js
         uses: actions/setup-node@v4

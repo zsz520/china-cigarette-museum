@@ -85,7 +85,8 @@ i18n
       escapeValue: false,
     },
     detection: {
-      order: ["localStorage", "navigator", "htmlTag"],
+      // 首次访问默认中文（html lang="zh-CN"），用户手动切换语言后记录到 localStorage
+      order: ["localStorage", "htmlTag", "navigator"],
       caches: ["localStorage"],
       lookupLocalStorage: "i18nextLng",
     },

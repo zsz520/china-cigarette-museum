@@ -10,6 +10,7 @@ import type { Brand as RawBrand, Product as RawProduct } from "./types";
 // 拼音映射表 — 覆盖所有品牌名到 URL-safe 拼音
 // ============================================================
 const pinyinMap: Record<string, string> = {
+  温拿: "wenna",
   黄鹤楼: "huanghelou",
   娇子: "jiaozi",
   黄金叶: "huangjinye",
