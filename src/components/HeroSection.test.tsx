@@ -65,10 +65,9 @@ describe("HeroSection", () => {
     expect(screen.getByText("Why This Exists")).toBeInTheDocument();
   });
 
-  it("should have social links", () => {
+  it("should not render upstream author attribution", () => {
     render(<HeroSection />);
 
-    expect(screen.getByText("𝕏 by @gandli")).toBeInTheDocument();
-    expect(screen.getByText("by @gandli")).toBeInTheDocument();
+    expect(screen.queryByText(/@gandli/)).not.toBeInTheDocument();
   });
 });
