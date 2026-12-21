@@ -792,6 +792,18 @@ export const brands: BrandItem[] = [
     "company": "山西昆明烟草有限责任公司"
   },
   {
+    "id": 375,
+    "name": "龙烟",
+    "pinyin": "longyan",
+    "logo": "https://www.ciggies.app/api/img/brands/375.png",
+    "count": 8,
+    "region": "mainland",
+    "url": "https://www.ciggies.app/brand/375",
+    "descriptionEn": "A premium brand from the Heilongjiang Tobacco Industry Company.",
+    "descriptionCn": "为黑龙江烟草工业公司高端品牌。",
+    "company": "黑龙江烟草工业有限责任公司"
+  },
+  {
     "id": 374,
     "name": "三沙",
     "pinyin": "sansha",
@@ -862,18 +874,6 @@ export const brands: BrandItem[] = [
     "descriptionEn": "A renowned Dutch cigar brand. In 2003, Wuhan Tobacco (Group) Co., Ltd. collaborated with British American Tobacco to introduce the famous Dutch cigar brand 顺百利 (Schimmelpenninck) for domestic sales, under the authorization of British American Tobacco.",
     "descriptionCn": "为荷兰著名雪茄品牌。2003年，武汉烟草（集团）有限公司与英美烟草公司合作，通过英美烟草授权引入荷兰著名雪茄品牌顺百利（SCHIMMELPENNINCK）在国内销售。",
     "company": "湖北中烟工业有限责任公司"
-  },
-  {
-    "id": 375,
-    "name": "龙烟",
-    "pinyin": "longyan",
-    "logo": "https://www.ciggies.app/api/img/brands/375.png",
-    "count": 7,
-    "region": "mainland",
-    "url": "https://www.ciggies.app/brand/375",
-    "descriptionEn": "A premium brand from the Heilongjiang Tobacco Industry Company.",
-    "descriptionCn": "为黑龙江烟草工业公司高端品牌。",
-    "company": "黑龙江烟草工业有限责任公司"
   },
   {
     "id": 293,
